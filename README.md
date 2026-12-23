@@ -5,6 +5,7 @@
 📍 Cúcuta, Colombia <br>
 🎓 Estudiante de Ingeniería de Sistemas en la Universidad Francisco de Paula Santander (UFPS). <br>
 💼 Fundador y técnico en **[LS Solutions](https://ls-solutions-website.vercel.app/)**: soporte técnico, hardware y desarrollo de software. <br>
+🖥️ Portafolio: [portafolio-lesg.vercel.app](https://portafolio-lesg.vercel.app/) <br>
 
 ---
 
@@ -43,7 +44,7 @@ Tienda web para una pastelería artesanal, con panel administrativo para product
 ### 📚 Otros proyectos
 - 📻 **[AppEmisoras Cúcuta](https://github.com/lesg1151860/BroadcastersApp):** app Android en equipo que reúne las emisoras de los colegios de la ciudad (Kotlin, Jetpack Compose y Firebase).
 - 🐳 **[Práctica de Docker](https://github.com/lesg1151860/practica-docker):** contenerización de una aplicación con Flask y PostgreSQL, en pareja.
-- 🖥️ **[Portafolio](https://github.com/lesg14/portafolio-lesg):** mi sitio personal en HTML, CSS y JavaScript, sin frameworks.
+- 🖥️ **Portafolio** ([ver en línea](https://portafolio-lesg.vercel.app/) · [código](https://github.com/lesg14/portafolio-lesg)): mi sitio personal en HTML, CSS y JavaScript, sin frameworks.
 
 Mis proyectos académicos están en [@lesg1151860](https://github.com/lesg1151860).
 
@@ -86,4 +87,5 @@ Mis proyectos académicos están en [@lesg1151860](https://github.com/lesg115186
 ## 📫 Contacto
 - 📧 Correo: [luis.sotto1423@gmail.com](mailto:luis.sotto1423@gmail.com)
 - 💼 LinkedIn: [linkedin.com/in/lesg14](https://www.linkedin.com/in/lesg14/)
+- 🖥️ Portafolio: [portafolio-lesg.vercel.app](https://portafolio-lesg.vercel.app/)
 - 🌐 Empresa: [LS Solutions](https://ls-solutions-website.vercel.app/)
